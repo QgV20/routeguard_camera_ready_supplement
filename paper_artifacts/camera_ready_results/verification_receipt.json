@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "verified_utc": "2026-09-07T17:31:30.299182+00:00",
+  "manifest_sha256": "6de734612144d7e7cc72d56a0862a72a84eab755502e3fa39864b6625cc755db",
+  "verifier": "scripts/verify_camera_ready_manifest.py",
+  "verifier_sha256": "9648ade039620dd4c3dc33bd006345a2b3fd8c2caf586a7d6ed14884e3b97652",
+  "independent_check_count": 102,
+  "statement": "All numerical fields present in claim_manifest.json\u2014including its listed source and split hashes, classical operating points and bootstrap intervals, LLM confidence and agreement metrics, rejection comparators, and dense DistilBERT and 16-setting cost-parameter sensitivity analyses\u2014were independently recomputed from the manifest's listed inputs. Secondary analyses and manuscript values outside the manifest are not covered by this receipt."
+}

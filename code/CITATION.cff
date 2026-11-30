@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  Cite the preferred conference paper when using its methods or findings, and cite
+  the Zenodo artifact when using its implementation or frozen evidence. The
+  archival paper DOI and IEEE Xplore URL will be added only after publication.
+title: RouteGuard — Cost-Aware Abstention for Text Classification
+type: software
+authors:
+  - family-names: Gupta
+    given-names: Sachin
+repository-code: https://github.com/sachinkg12/RouteGuard
+url: https://sachinkg12.github.io/RouteGuard/
+version: 0.1.0
+date-released: 2026-09-07
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22609128
+    description: RouteGuard versioned artifact series (resolves to the latest release)
+license: MIT
+keywords:
+  - selective prediction
+  - abstention
+  - calibration
+  - IT ticket routing
+  - large language models
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Gupta
+      given-names: Sachin
+  title: Cost-Aware Abstention for LLM-Based IT Ticket Classification
+  collection-title: Proceedings of the IEEE International Conference on Tools with Artificial Intelligence (ICTAI)
+  year: 2026
