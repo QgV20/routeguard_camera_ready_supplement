@@ -1,0 +1,4 @@
+model,setting,confidence_method,ece,mean_confidence,accuracy
+tfidf_logreg,classical,model_reported,0.10575785459650205,0.7418432742840247,0.8476011288805269
+tfidf_svm,classical,model_reported,0.045380128242747425,0.8175921437064186,0.8623392913138915
+tfidf_random_forest,classical,model_reported,0.1780878715027351,0.6386132887355841,0.8166614403679314

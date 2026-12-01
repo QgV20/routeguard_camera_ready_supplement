@@ -1,0 +1,16 @@
+model,setting,true_label,predicted_label,count,example_ticket
+tfidf_logreg,classical,HR Support,Hardware,190,jobs error project jobs error hi helped fix below issue deploy test si deploy exiting with error find any executable please log ticket for thank you engineer
+tfidf_logreg,classical,Miscellaneous,Hardware,155,changes tuesday re streamline hi also double cannot found best regards officer registered st floor registration vat social tuesday streamline hi please changes keep active deactivated kept under thank
+tfidf_logreg,classical,Access,Hardware,130,applications down message site can be reached when trying access either confluence or
+tfidf_logreg,classical,Hardware,HR Support,106,oracle request reverse batch wednesday march pm re reverse batch hi please investigated thanks march reverse batch hello please help identify did batch important find out person context made find reas
+tfidf_logreg,classical,Administrative rights,Hardware,104,restart sent monday restart server does work please restart application engineer en
+tfidf_svm,classical,HR Support,Hardware,149,update the lock screen with the annual it survey link message update lock screen annual survey link hello preparing next annual satisfaction survey aiming launch mid next informed possibility also upd
+tfidf_svm,classical,Miscellaneous,Hardware,120,changes tuesday re streamline hi also double cannot found best regards officer registered st floor registration vat social tuesday streamline hi please changes keep active deactivated kept under thank
+tfidf_svm,classical,Hardware,HR Support,114,oracle request reverse batch wednesday march pm re reverse batch hi please investigated thanks march reverse batch hello please help identify did batch important find out person context made find reas
+tfidf_svm,classical,Access,Hardware,88,hardware temporarily request hardware temporarily hello please assign period justification by test training held inside therefore ask also possible setup guest visitor user done possible until friday 
+tfidf_svm,classical,Hardware,Miscellaneous,88,critical alert sent wednesday november critical alert following alert occurred status active description tape failed operation failed because protection agent failure
+tfidf_random_forest,classical,Miscellaneous,Hardware,250,block domains and traffic tuesday pm traffic importance high hello teams please log two tickets light attached reported outbreak addresses possible french cooking traffic thank
+tfidf_random_forest,classical,HR Support,Hardware,217,jobs error project jobs error hi helped fix below issue deploy test si deploy exiting with error find any executable please log ticket for thank you engineer
+tfidf_random_forest,classical,Access,Hardware,175,oracle expense app logging error sent december re expense app entered information used got reset get error sent wednesday november expense app hello please note you have received regarding your app pa
+tfidf_random_forest,classical,Administrative rights,Hardware,160,restart sent monday restart server does work please restart application engineer en
+tfidf_random_forest,classical,Hardware,HR Support,116,access to tuesday cannot hi help which connected via via browser luck both located thanks

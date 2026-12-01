@@ -1,0 +1,6 @@
+flowchart LR
+    A[Ticket Text] --> B[Classifier]
+    B --> C[Confidence Estimator]
+    C --> D{Abstention Policy}
+    D -->|AUTO_ROUTE| E[Automated Routing]
+    D -->|DEFER_TO_HUMAN| F[Human Triage]
