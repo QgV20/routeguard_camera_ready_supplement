@@ -1,0 +1,2 @@
+model,setting,accuracy,macro_f1,weighted_f1,parse_error_rate,invalid_label_rate
+tfidf_logreg,classical,0.8476011288805269,0.8429622123283886,0.8476130755729214,0.0,0.0

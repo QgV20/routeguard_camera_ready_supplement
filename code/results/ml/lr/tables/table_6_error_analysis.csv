@@ -1,0 +1,6 @@
+model,setting,true_label,predicted_label,count,example_ticket
+tfidf_logreg,classical,HR Support,Hardware,190,jobs error project jobs error hi helped fix below issue deploy test si deploy exiting with error find any executable please log ticket for thank you engineer
+tfidf_logreg,classical,Miscellaneous,Hardware,155,changes tuesday re streamline hi also double cannot found best regards officer registered st floor registration vat social tuesday streamline hi please changes keep active deactivated kept under thank
+tfidf_logreg,classical,Access,Hardware,130,applications down message site can be reached when trying access either confluence or
+tfidf_logreg,classical,Hardware,HR Support,106,oracle request reverse batch wednesday march pm re reverse batch hi please investigated thanks march reverse batch hello please help identify did batch important find out person context made find reas
+tfidf_logreg,classical,Administrative rights,Hardware,104,restart sent monday restart server does work please restart application engineer en

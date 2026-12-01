@@ -1,0 +1,49 @@
+run_id: default_real
+output_dir: outputs
+dataset:
+  dataset_name: it_service_ticket_classification
+  dataset_path: data/it_service_tickets.csv
+  text_column: Document
+  label_column: Topic_group
+  minimum_class_count: 10
+  max_test_samples_for_llm: 1000
+  max_calib_samples_for_llm: 500
+  random_seed: 42
+  synthetic_n_per_class: 80
+split:
+  train_fraction: 0.7
+  calibration_fraction: 0.1
+  test_fraction: 0.2
+classical:
+  enabled: true
+  name: tfidf_logreg
+  max_features: 100000
+  ngram_max: 2
+  C: 1.0
+extra_predictors: []
+llm_experiments: []
+confidence:
+  methods:
+  - model_reported
+abstention:
+  thresholds:
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  agreement_min: 2
+  include_agreement_policies: false
+cost:
+  correct_auto_route: 0.0
+  human_triage: 1.0
+  wrong_auto_route_options:
+  - 2.0
+  - 5.0
+  - 10.0
+  default_wrong_auto_route: 5.0
+bootstrap:
+  enabled: true
+  samples: 1000
+  seed: 1337
+prompt_template_version: v1

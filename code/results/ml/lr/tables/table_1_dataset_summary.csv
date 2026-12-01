@@ -1,0 +1,2 @@
+n_tickets,n_classes,train_size,calibration_size,test_size,median_ticket_length,class_imbalance
+47837,8,33486,4784,9567,175,max/min = 13617/1760 (7.74x)
