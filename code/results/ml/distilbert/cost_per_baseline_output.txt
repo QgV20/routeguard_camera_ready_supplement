@@ -1,0 +1,36 @@
+﻿
+=== TF-IDF + LR ===
+  Calibration U-curve: 0.5=0.496 0.6=0.462 0.7=0.474 0.8=0.535 0.9=0.652
+  tau* (calibration-selected) = 0.60
+  always_route on test   E[cost] = 0.7620
+  threshold@0.60 on test E[cost] = 0.4747
+  relative reduction = 37.71%
+  ratio-bootstrap CI = [35.33%, 40.03%]
+  coverage = 70.5%, acc on routed = 94.9%, wrong-route rate = 3.59%
+
+=== TF-IDF + Linear SVM ===
+  Calibration U-curve: 0.5=0.547 0.6=0.452 0.7=0.418 0.8=0.439 0.9=0.545
+  tau* (calibration-selected) = 0.70
+  always_route on test   E[cost] = 0.6883
+  threshold@0.70 on test E[cost] = 0.4352
+  relative reduction = 36.77%
+  ratio-bootstrap CI = [34.32%, 39.13%]
+  coverage = 74.8%, acc on routed = 95.1%, wrong-route rate = 3.66%
+
+=== TF-IDF + Random Forest ===
+  Calibration U-curve: 0.5=0.543 0.6=0.545 0.7=0.638 0.8=0.751 0.9=0.861
+  tau* (calibration-selected) = 0.50
+  always_route on test   E[cost] = 0.9167
+  threshold@0.50 on test E[cost] = 0.5779
+  relative reduction = 36.96%
+  ratio-bootstrap CI = [34.76%, 39.07%]
+  coverage = 71.0%, acc on routed = 91.9%, wrong-route rate = 5.75%
+
+=== DistilBERT (frozen calibration/test predictions) ===
+  Calibration U-curve: 0.5=0.514 0.6=0.459 0.7=0.407 0.8=0.372 0.9=0.358
+  tau* (calibration-selected) = 0.90
+  always_route on test E[cost] = 0.6151
+  threshold@0.90 on test E[cost] = 0.3965
+  relative reduction = 35.55%
+  ratio-bootstrap CI = [32.88%, 38.24%]
+  coverage = 77.1%, acc on routed = 95.7%, wrong-route rate = 3.34%
